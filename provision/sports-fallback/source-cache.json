@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-11-28T00:24:49.601894+00:00",
+    "updated_utc": "2026-11-28T22:43:01.627588+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -370,7 +370,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-11-28T00:24:49.601894+00:00",
+    "updated_utc": "2026-11-28T22:43:01.627588+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -891,13 +891,6 @@
         "#EXTINF:-1 tvg-id=\"GolfChannel.us\" tvg-name=\"Golf Channel\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",Golf Channel",
         [],
         "https://tvsen6.aynaott.com/golfchannel/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"HardKnocks.ca\" tvg-name=\"Hard Knocks\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Hard Knocks",
-        [
-          "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0"
-        ],
-        "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Hard-Knocks-DistroTV/109.m3u8?ads.vf=6pOF6kgy418"
       ],
       [
         "#EXTINF:-1 tvg-id=\"HardKnocks.ca\" tvg-name=\"Hard Knocks\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Hard Knocks",
