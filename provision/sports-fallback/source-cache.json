@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-12-01T07:35:14.622417+00:00",
+    "updated_utc": "2026-12-02T14:21:59.541337+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -370,7 +370,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-12-01T07:35:14.622417+00:00",
+    "updated_utc": "2026-12-02T14:21:59.541337+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -535,21 +535,6 @@
           "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
         ],
         "http://45.142.104.86/stream/15/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"DAZNCombat.uk\" tvg-name=\"DAZN Combat\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"684p\",DAZN Combat",
-        [],
-        "https://jmp2.uk/plu-648056f0f77b61000828f1ba.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"DAZNCombat.uk\" tvg-name=\"DAZN Combat\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"684p\",DAZN Combat",
-        [],
-        "https://jmp2.uk/plu-64805755536e0c0008a19fa1.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"DAZNCombat.uk\" tvg-name=\"DAZN Combat\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",DAZN Combat",
-        [],
-        "https://jmp2.uk/plu-64805922536e0c0008a1a1e6.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"DAZNCombat.uk\" tvg-name=\"DAZN Combat\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"684p\",DAZN Combat",
@@ -1544,6 +1529,11 @@
         "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8"
       ],
       [
+        "#EXTINF:-1 tvg-id=\"SkySportsNews.ie\" tvg-name=\"Sky Sports News\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Sky Sports News",
+        [],
+        "http://92.118.39.47:8081/skyarena/index.m3u8"
+      ],
+      [
         "#EXTINF:-1 tvg-id=\"SkySportsNews.uk\" tvg-name=\"Sky Sports News\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",Sky Sports News",
         [
           "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
@@ -1563,11 +1553,6 @@
         "#EXTINF:-1 tvg-id=\"SlopesTV.us\" tvg-name=\"Slopes TV\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Slopes TV",
         [],
         "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"SonySportsTen2.in\" tvg-name=\"Sony Sports Ten 2\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Sony Sports Ten 2",
-        [],
-        "http://103.16.24.4:8083/6.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"Sport.kg\" tvg-name=\"Sport\" group-title=\"Sports\" tvg-language=\"eng;kir;rus\" tvg-quality=\"480p\",Sport",
