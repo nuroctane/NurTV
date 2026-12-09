@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-12-08T05:35:07.423790+00:00",
+    "updated_utc": "2026-12-09T02:24:27.476149+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -226,6 +226,11 @@
         "#EXTINF:-1 channel-id=\"9fc6583c28985e15b3f05b46f5d77957\" tvg-id=\"9fc6583c28985e15b3f05b46f5d77957\" tvg-chno=\"5077\" tvg-name=\"FreeTV Acci\u00f3n\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/9fc6583c28985e15b3f05b46f5d77957/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1710282473878_FREETV_Accion_260x147.png\" group-title=\"Sports\",FreeTV Acci\u00f3n",
         [],
         "https://jmp2.uk/rok-9fc6583c28985e15b3f05b46f5d77957.m3u8"
+      ],
+      [
+        "#EXTINF:-1 channel-id=\"9b3f0b588b03c9126a053d3eebfc58db\" tvg-id=\"9b3f0b588b03c9126a053d3eebfc58db\" tvg-chno=\"5080\" tvg-name=\"FreeTV Asia\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/9b3f0b588b03c9126a053d3eebfc58db/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1736789758464_FreeTV_Asia_HUD_Logo_.png\" group-title=\"Sports\",FreeTV Asia",
+        [],
+        "https://jmp2.uk/rok-9b3f0b588b03c9126a053d3eebfc58db.m3u8"
       ],
       [
         "#EXTINF:-1 channel-id=\"b29445028909978c06411a954c4b955e\" tvg-id=\"b29445028909978c06411a954c4b955e\" tvg-chno=\"5116\" tvg-name=\"FreeTV Cl\u00e1sico\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/b29445028909978c06411a954c4b955e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1792624571656_FreeTV-Clasico-Info-HUD-channel-Identifier_260x147.png\" group-title=\"Sports\",FreeTV Cl\u00e1sico",
@@ -365,7 +370,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-12-08T05:35:07.423790+00:00",
+    "updated_utc": "2026-12-09T02:24:27.476149+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -436,6 +441,21 @@
         "#EXTINF:-1 tvg-id=\"AntenaPlayEvents.ro\" tvg-name=\"AntenaPlay Events\" group-title=\"Sports\" tvg-language=\"eng;ron\" tvg-quality=\"576i\",AntenaPlay Events",
         [],
         "https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"beINSportsEnglish1.qa\" tvg-name=\"beIN Sports English 1\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",beIN Sports English 1",
+        [],
+        "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"beINSportsEnglish2.qa\" tvg-name=\"beIN Sports English 2\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",beIN Sports English 2",
+        [],
+        "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"beINSportsEnglish3.qa\" tvg-name=\"beIN Sports English 3\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",beIN Sports English 3",
+        [],
+        "http://27.124.71.27/beIN_Sports_3/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"beINSportsUSA.us\" tvg-name=\"beIN Sports USA\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",beIN Sports USA",
@@ -612,6 +632,11 @@
         "#EXTINF:-1 tvg-id=\"ESPNU.us\" tvg-name=\"ESPNU\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",ESPNU",
         [],
         "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"EuropeanRacingChannel.uk\" tvg-name=\"European Racing Channel\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",European Racing Channel",
+        [],
+        "http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0"
       ],
       [
         "#EXTINF:-1 tvg-id=\"Eurosport.fr\" tvg-name=\"Eurosport\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",Eurosport",
@@ -1430,27 +1455,6 @@
         "https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8"
       ],
       [
-        "#EXTINF:-1 tvg-id=\"SetantaSports.uk\" tvg-name=\"Setanta Sports\" group-title=\"Sports\" tvg-language=\"eng;ukr\" tvg-quality=\"1080p\",Setanta Sports",
-        [
-          "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-        ],
-        "http://stream.mcquack.net/313/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"SetantaSports1Eurasia.ie\" tvg-name=\"Setanta Sports 1 Eurasia\" group-title=\"Sports\" tvg-language=\"eng;rus\" tvg-quality=\"1080p\",Setanta Sports 1 Eurasia",
-        [
-          "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-        ],
-        "http://stream.mcquack.net/234/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"SetantaSports2Eurasia.ie\" tvg-name=\"Setanta Sports 2 Eurasia\" group-title=\"Sports\" tvg-language=\"eng;rus\" tvg-quality=\"1080p\",Setanta Sports 2 Eurasia",
-        [
-          "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-        ],
-        "http://stream.mcquack.net/235/index.m3u8"
-      ],
-      [
         "#EXTINF:-1 tvg-id=\"SetantaSportsPlusGeorgia.ge\" tvg-name=\"Setanta Sports+ Georgia\" group-title=\"Sports\" tvg-language=\"eng;kat\" tvg-quality=\"1080p\",Setanta Sports+ Georgia",
         [],
         "http://85.117.61.84/setanta2/index.m3u8"
@@ -1523,20 +1527,6 @@
         "#EXTINF:-1 tvg-id=\"Sport.kg\" tvg-name=\"Sport\" group-title=\"Sports\" tvg-language=\"eng;kir;rus\" tvg-quality=\"480p\",Sport",
         [],
         "https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"Sport1Baltic.ua\" tvg-name=\"Sport 1 Baltic\" group-title=\"Sports\" tvg-language=\"eng;rus;ukr\" tvg-quality=\"1080p\",Sport 1 Baltic",
-        [
-          "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-        ],
-        "http://stream.mcquack.net/461/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"Sport5.ua\" tvg-name=\"Sport 5\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Sport 5",
-        [
-          "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-        ],
-        "http://stream.mcquack.net/212/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"SportsFirstTV.us\" tvg-name=\"Sports First TV\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Sports First TV",
