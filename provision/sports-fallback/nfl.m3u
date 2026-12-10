@@ -1,5 +1,5 @@
 #EXTM3U
-# Generated 2026-12-09 02:24 UTC: NFL-capable public channels that were streaming at build time.
+# Generated 2026-12-10 06:42 UTC: NFL-capable public channels that were streaming at build time.
 # National carriers first (NFL Network, ESPN, ESPN2, FS1, FOX Deportes), then local FOX/CBS/NBC/ABC.
 # Local stations' web streams can black out network games.
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" group-title="NFL" tvg-language="eng" tvg-quality="720p",ESPN

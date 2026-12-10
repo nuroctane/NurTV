@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T02:24:27.476149+00:00",
+  "generated_utc": "2026-12-10T06:41:58.320054+00:00",
   "sources": {
     "tubi": {
       "status": "cached",
@@ -11,13 +11,13 @@
       "status": "ok",
       "available": 47,
       "kept": 47,
-      "last_good_utc": "2026-12-09T02:24:27.476149+00:00"
+      "last_good_utc": "2026-12-10T06:41:58.320054+00:00"
     },
     "atlas-eng-sports": {
       "status": "ok",
       "available": 324,
       "kept": 324,
-      "last_good_utc": "2026-12-09T02:24:27.476149+00:00"
+      "last_good_utc": "2026-12-10T06:41:58.320054+00:00"
     }
   },
   "total": 396,
