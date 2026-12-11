@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-12-10T06:41:58.320054+00:00",
+    "updated_utc": "2026-12-11T08:24:35.254093+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -370,7 +370,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-12-10T06:41:58.320054+00:00",
+    "updated_utc": "2026-12-11T08:24:35.254093+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -971,11 +971,6 @@
         "#EXTINF:-1 tvg-id=\"MMATV.us\" tvg-name=\"MMA TV\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",MMA TV",
         [],
         "http://31.148.48.15/M1_Global/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"MMATVcom.ru\" tvg-name=\"MMA-TV.com\" group-title=\"Sports\" tvg-language=\"eng;rus\" tvg-quality=\"1080p\",MMA-TV.com",
-        [],
-        "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"MMATVcom.ru\" tvg-name=\"MMA-TV.com\" group-title=\"Sports\" tvg-language=\"eng;rus\" tvg-quality=\"1080p\",MMA-TV.com",
@@ -1868,16 +1863,6 @@
         "#EXTINF:-1 tvg-id=\"USANetwork.us\" tvg-name=\"USA Network\" group-title=\"Comedy;Movies;Series;Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",USA Network",
         [],
         "http://200.32.231.178/USA_NETWORK/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"VoyoEvents.ro\" tvg-name=\"Voyo Events\" group-title=\"Sports\" tvg-language=\"eng;ron\" tvg-quality=\"576i\",Voyo Events",
-        [],
-        "http://89.45.22.101:8011/play/a001/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"VoyoEvents.ro\" tvg-name=\"Voyo Events\" group-title=\"Sports\" tvg-language=\"eng;ron\" tvg-quality=\"576i\",Voyo Events",
-        [],
-        "http://89.45.22.101:8011/play/a002/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"WSport.za\" tvg-name=\"W-Sport\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",W-Sport",
