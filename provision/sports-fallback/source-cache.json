@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-12-11T08:24:35.254093+00:00",
+    "updated_utc": "2026-12-12T08:39:25.381243+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -370,7 +370,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-12-11T08:24:35.254093+00:00",
+    "updated_utc": "2026-12-12T08:39:25.381243+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -1098,11 +1098,6 @@
         "#EXTINF:-1 tvg-id=\"NFLChannel.us\" tvg-name=\"NFL Channel\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",NFL Channel",
         [],
         "https://pb-we3ltka9xobj6.akamaized.net/master.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"NFLNetwork.us\" tvg-name=\"NFL Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",NFL Network",
-        [],
-        "https://tvsen6.aynaott.com/nfl/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",NHL AntenaPlay",
