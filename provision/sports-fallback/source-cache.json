@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-12-16T07:56:03.428113+00:00",
+    "updated_utc": "2026-12-16T23:22:34.574978+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -298,6 +298,11 @@
         "https://jmp2.uk/rok-c5e8a74546771de365652cd053f73351.m3u8"
       ],
       [
+        "#EXTINF:-1 channel-id=\"fce0a9a6ddc2ab7d44ecfea7037180b3\" tvg-id=\"fce0a9a6ddc2ab7d44ecfea7037180b3\" tvg-chno=\"1216\" tvg-name=\"Ski & Snowboard World Cup\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/fce0a9a6ddc2ab7d44ecfea7037180b3/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004568042_S_SWC_HUD_logo_260x147_centre_aligned.png\" group-title=\"Sports\",Ski & Snowboard World Cup",
+        [],
+        "https://jmp2.uk/rok-fce0a9a6ddc2ab7d44ecfea7037180b3.m3u8"
+      ],
+      [
         "#EXTINF:-1 channel-id=\"62f1cd0d4c395a2a8ab72cff688666a0\" tvg-id=\"62f1cd0d4c395a2a8ab72cff688666a0\" tvg-chno=\"810\" tvg-name=\"SPORTSGRID\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/62f1cd0d4c395a2a8ab72cff688666a0/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1668537442136_ROKU-SPORTSGRID-LIVE-HUD-LOGO-EFEFEF.png\" group-title=\"Sports\",SPORTSGRID",
         [],
         "https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8"
@@ -370,7 +375,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-12-16T07:56:03.428113+00:00",
+    "updated_utc": "2026-12-16T23:22:34.574978+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -481,6 +486,11 @@
         "#EXTINF:-1 tvg-id=\"BellatorMMA.us\" tvg-name=\"Bellator MMA\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"480i\",Bellator MMA",
         [],
         "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"BigTenNetwork.us\" tvg-name=\"Big Ten Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Big Ten Network",
+        [],
+        "http://23.237.104.106:8080/USA_BTN/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"BilliardTV.us\" tvg-name=\"Billiard TV\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Billiard TV",
