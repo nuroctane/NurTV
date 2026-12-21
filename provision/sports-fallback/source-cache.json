@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-12-20T20:30:06.712565+00:00",
+    "updated_utc": "2026-12-21T23:29:37.241292+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -375,7 +375,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-12-20T20:30:06.712565+00:00",
+    "updated_utc": "2026-12-21T23:29:37.241292+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -538,6 +538,16 @@
         "https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8"
       ],
       [
+        "#EXTINF:-1 tvg-id=\"DAZN1.uk\" tvg-name=\"DAZN 1\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",DAZN 1",
+        [],
+        "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"DAZN3.uk\" tvg-name=\"DAZN 3\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",DAZN 3",
+        [],
+        "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8"
+      ],
+      [
         "#EXTINF:-1 tvg-id=\"DAZNCombat.uk\" tvg-name=\"DAZN Combat\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"684p\",DAZN Combat",
         [],
         "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
@@ -575,9 +585,19 @@
         "http://212.5.144.156:8080/espn/index.m3u8"
       ],
       [
+        "#EXTINF:-1 tvg-id=\"ESPN.us\" tvg-name=\"ESPN\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",ESPN",
+        [],
+        "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      ],
+      [
         "#EXTINF:-1 tvg-id=\"ESPN.us\" tvg-name=\"ESPN\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",ESPN",
         [],
         "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"ESPN2.us\" tvg-name=\"ESPN 2\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",ESPN 2",
+        [],
+        "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"ESPN2.us\" tvg-name=\"ESPN 2\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",ESPN 2",
@@ -593,6 +613,11 @@
         "#EXTINF:-1 tvg-id=\"ESPNU.us\" tvg-name=\"ESPNU\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",ESPNU",
         [],
         "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"ESPNU.us\" tvg-name=\"ESPNU\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",ESPNU",
+        [],
+        "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"Eurosport1.fr\" tvg-name=\"Eurosport 1\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Eurosport 1",
@@ -613,6 +638,11 @@
         "#EXTINF:-1 tvg-id=\"F1Channel.ie\" tvg-name=\"F1 Channel\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",F1 Channel",
         [],
         "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"FanDuelTV.us\" tvg-name=\"FanDuel TV\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",FanDuel TV",
+        [],
+        "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"FastFunBox.nl\" tvg-name=\"Fast&FunBox\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",Fast&FunBox",
@@ -765,6 +795,11 @@
         "#EXTINF:-1 tvg-id=\"FoxSports1.us\" tvg-name=\"Fox Sports 1\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Fox Sports 1",
         [],
         "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"FoxSports2.us\" tvg-name=\"Fox Sports 2\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Fox Sports 2",
+        [],
+        "http://23.237.104.27:8080/USA_FS1/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"FoxSportsNews.au\" tvg-name=\"Fox Sports News\" group-title=\"News;Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Fox Sports News",
@@ -1012,6 +1047,11 @@
         "https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8"
       ],
       [
+        "#EXTINF:-1 tvg-id=\"NESN.us\" tvg-name=\"NESN\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",NESN",
+        [],
+        "http://23.237.104.106:8080/USA_NESN/index.m3u8"
+      ],
+      [
         "#EXTINF:-1 tvg-id=\"NFLChannel.us\" tvg-name=\"NFL Channel\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",NFL Channel",
         [],
         "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8"
@@ -1020,6 +1060,16 @@
         "#EXTINF:-1 tvg-id=\"NFLChannel.us\" tvg-name=\"NFL Channel\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",NFL Channel",
         [],
         "https://pb-we3ltka9xobj6.akamaized.net/master.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"NFLNetwork.us\" tvg-name=\"NFL Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",NFL Network",
+        [],
+        "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",NHL AntenaPlay",
+        [],
+        "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",NHL AntenaPlay",
@@ -1212,6 +1262,16 @@
         "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
       ],
       [
+        "#EXTINF:-1 tvg-id=\"PremierSports1.ie\" tvg-name=\"Premier Sports 1\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Premier Sports 1",
+        [],
+        "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"PremierSports2.ie\" tvg-name=\"Premier Sports 2\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Premier Sports 2",
+        [],
+        "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
+      ],
+      [
         "#EXTINF:-1 tvg-id=\"PremierSports2.ph\" tvg-name=\"Premier Sports 2\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Premier Sports 2",
         [],
         "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
@@ -1220,6 +1280,11 @@
         "#EXTINF:-1 tvg-id=\"RACERInternational.pl\" tvg-name=\"RACER International\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",RACER International",
         [],
         "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"RacerNetwork.us\" tvg-name=\"Racer Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Racer Network",
+        [],
+        "http://23.237.104.106:8080/USA_MAV_TV/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"RacerNetwork.us\" tvg-name=\"Racer Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Racer Network",
@@ -1365,6 +1430,11 @@
         "#EXTINF:-1 tvg-id=\"SECNetwork.us\" tvg-name=\"SEC Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",SEC Network",
         [],
         "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"SECNetwork.us\" tvg-name=\"SEC Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",SEC Network",
+        [],
+        "http://edge02.cdn.omxx.net/live/en/us/unit/sec_network/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"SetantaSportsPlusGeorgia.ge\" tvg-name=\"Setanta Sports+ Georgia\" group-title=\"Sports\" tvg-language=\"eng;kat\" tvg-quality=\"1080p\",Setanta Sports+ Georgia",
@@ -1807,6 +1877,11 @@
         "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
       ],
       [
+        "#EXTINF:-1 tvg-id=\"WillowSports.us\" tvg-name=\"Willow Sports\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Willow Sports",
+        [],
+        "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      ],
+      [
         "#EXTINF:-1 tvg-id=\"WillowSports.us\" tvg-name=\"Willow Sports\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Willow Sports",
         [],
         "https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8"
@@ -1905,6 +1980,11 @@
         "#EXTINF:-1 tvg-id=\"YesNetwork.us\" tvg-name=\"Yes Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Yes Network",
         [],
         "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"YesNetwork.us\" tvg-name=\"Yes Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Yes Network",
+        [],
+        "http://edge02.cdn.omxx.net/live/en/us/unit/yes_network/index.m3u8"
       ]
     ]
   }
