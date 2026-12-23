@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T21:51:03.569131+00:00",
+  "generated_utc": "2026-12-23T21:51:55.444304+00:00",
   "sources": {
     "tubi": {
       "status": "cached",
@@ -11,15 +11,15 @@
       "status": "ok",
       "available": 48,
       "kept": 48,
-      "last_good_utc": "2026-12-22T21:51:03.569131+00:00"
+      "last_good_utc": "2026-12-23T21:51:55.444304+00:00"
     },
     "atlas-eng-sports": {
       "status": "ok",
-      "available": 326,
-      "kept": 326,
-      "last_good_utc": "2026-12-22T21:51:03.569131+00:00"
+      "available": 318,
+      "kept": 318,
+      "last_good_utc": "2026-12-23T21:51:55.444304+00:00"
     }
   },
-  "total": 399,
+  "total": 391,
   "nfl": 14
 }
