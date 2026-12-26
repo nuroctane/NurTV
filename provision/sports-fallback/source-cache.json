@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-12-25T21:53:13.774673+00:00",
+    "updated_utc": "2026-12-26T20:42:18.622108+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -375,7 +375,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-12-25T21:53:13.774673+00:00",
+    "updated_utc": "2026-12-26T20:42:18.622108+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -558,7 +558,7 @@
         "https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8"
       ],
       [
-        "#EXTINF:-1 tvg-id=\"DAZN1.uk\" tvg-name=\"DAZN 1\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",DAZN 1",
+        "#EXTINF:-1 tvg-id=\"DAZN1.uk\" tvg-name=\"DAZN 1\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",DAZN 1",
         [],
         "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8"
       ],
@@ -1135,11 +1135,6 @@
         "#EXTINF:-1 tvg-id=\"NFLRedZone.us\" tvg-name=\"NFL RedZone\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",NFL RedZone",
         [],
         "http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",NHL AntenaPlay",
-        [],
-        "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576p\",NHL AntenaPlay",
@@ -1890,7 +1885,7 @@
       [
         "#EXTINF:-1 tvg-id=\"VideolandSports.tw\" tvg-name=\"Videoland Sports\" group-title=\"Sports\" tvg-language=\"eng;zho\" tvg-quality=\"480i\",Videoland Sports",
         [],
-        "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport"
+        "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport"
       ],
       [
         "#EXTINF:-1 tvg-id=\"WSport.za\" tvg-name=\"W-Sport\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",W-Sport",
