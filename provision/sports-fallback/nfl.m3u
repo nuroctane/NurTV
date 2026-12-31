@@ -1,5 +1,5 @@
 #EXTM3U
-# Generated 2026-12-29 22:38 UTC: NFL-capable public channels that were streaming at build time.
+# Generated 2026-12-31 00:07 UTC: NFL-capable public channels that were streaming at build time.
 # National carriers first (NFL Network, ESPN, ESPN2, FS1, FOX Deportes), then local FOX/CBS/NBC/ABC.
 # Local stations' web streams can black out network games.
 #EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="NFL Network" group-title="NFL" tvg-language="eng" tvg-quality="1080p",NFL Network
@@ -22,9 +22,9 @@ http://168.228.194.242:48002/play/a0of/index.m3u8
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 #EXTINF:-1 tvg-id="NFLChannel.us" tvg-name="NFL Channel" group-title="NFL" tvg-language="eng" tvg-quality="1080p",NFL Channel
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
-#EXTINF:-1 channel-id="USBC600014FT" tvg-id="USBC600014FT" tvg-chno="99999" tvg-name="FOX 13 Salt Lake" tvg-logo="" group-title="NFL",FOX 13 Salt Lake
+#EXTINF:-1 channel-id="USBC600014FT" tvg-id="USBC600014FT" tvg-chno="" tvg-name="FOX 13 Salt Lake" tvg-logo="" group-title="NFL",FOX 13 Salt Lake
 https://jmp2.uk/stvp-USBC600014FT
-#EXTINF:-1 channel-id="USBC500005PQ" tvg-id="USBC500005PQ" tvg-chno="99999" tvg-name="FOX 8 WVUE New Orleans" tvg-logo="" group-title="NFL",FOX 8 WVUE New Orleans
+#EXTINF:-1 channel-id="USBC500005PQ" tvg-id="USBC500005PQ" tvg-chno="" tvg-name="FOX 8 WVUE New Orleans" tvg-logo="" group-title="NFL",FOX 8 WVUE New Orleans
 https://jmp2.uk/stvp-USBC500005PQ
 #EXTINF:-1 tvg-id="Fox.us@KCPQ" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="NFL",Fox KCPQ (1080p)
 https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
@@ -64,7 +64,7 @@ https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist
 https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WXXVTV" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="NFL",Fox WXXV-TV (720p)
 https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8
-#EXTINF:-1 channel-id="US380000137" tvg-id="US380000137" tvg-chno="99999" tvg-name="CBS 6 Richmond WTVR" tvg-logo="" group-title="NFL",CBS 6 Richmond WTVR
+#EXTINF:-1 channel-id="US380000137" tvg-id="US380000137" tvg-chno="" tvg-name="CBS 6 Richmond WTVR" tvg-logo="" group-title="NFL",CBS 6 Richmond WTVR
 https://jmp2.uk/stvp-US380000137
 #EXTINF:-1 tvg-id="CBS.us@KBZK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/KBZK_7_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="NFL",CBS KBZK (1080p)
 https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8
