@@ -130,7 +130,7 @@
     ]
   },
   "roku": {
-    "updated_utc": "2026-12-31T22:32:51.911616+00:00",
+    "updated_utc": "2027-01-01T22:37:41.106711+00:00",
     "entries": [
       [
         "#EXTINF:-1 channel-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-id=\"98cafb7f4b01848a967fda4bd2225bd7\" tvg-chno=\"1219\" tvg-name=\"Unbeaten Sports\" tvg-logo=\"https://images.sr.roku.com/idType/roku-trc/context/trc/id/98cafb7f4b01848a967fda4bd2225bd7/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783443201350_unbeaten_sports_logo_hud.png\" group-title=\"3X3 Basketball\",Unbeaten Sports",
@@ -375,7 +375,7 @@
     ]
   },
   "atlas-eng-sports": {
-    "updated_utc": "2026-12-31T22:32:51.911616+00:00",
+    "updated_utc": "2027-01-01T22:37:41.106711+00:00",
     "entries": [
       [
         "#EXTINF:-1 tvg-id=\"30AGolfKingdom.us\" tvg-name=\"30A Golf Kingdom\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",30A Golf Kingdom",
@@ -1234,6 +1234,11 @@
       [
         "#EXTINF:-1 tvg-id=\"PremierSports.ph\" tvg-name=\"Premier Sports\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Premier Sports",
         [],
+        "http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+      ],
+      [
+        "#EXTINF:-1 tvg-id=\"PremierSports.ph\" tvg-name=\"Premier Sports\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Premier Sports",
+        [],
         "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
       ],
       [
@@ -1733,11 +1738,6 @@
         "http://stream.smashmalta.com:25461/smash/public/29"
       ],
       [
-        "#EXTINF:-1 tvg-id=\"TVMsportPlus.mt\" tvg-name=\"TVMsport+\" group-title=\"Sports\" tvg-language=\"eng;mlt\" tvg-quality=\"720p\",TVMsport+",
-        [],
-        "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8"
-      ],
-      [
         "#EXTINF:-1 tvg-id=\"TVSBowlingNetwork.us\" tvg-name=\"TVS Bowling Network\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",TVS Bowling Network",
         [],
         "https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8"
@@ -1801,16 +1801,6 @@
         "#EXTINF:-1 tvg-id=\"WSport.za\" tvg-name=\"W-Sport\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"576i\",W-Sport",
         [],
         "http://88.212.7.14/live/wsport_atk/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"Willow.us\" tvg-name=\"Willow\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Willow",
-        [],
-        "https://tvsen5.aynaott.com/willowhd/index.m3u8"
-      ],
-      [
-        "#EXTINF:-1 tvg-id=\"Willow.us\" tvg-name=\"Willow\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"720p\",Willow",
-        [],
-        "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8"
       ],
       [
         "#EXTINF:-1 tvg-id=\"WillowSports.us\" tvg-name=\"Willow Sports\" group-title=\"Sports\" tvg-language=\"eng\" tvg-quality=\"1080p\",Willow Sports",
